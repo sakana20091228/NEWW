@@ -1,0 +1,19 @@
+name: stop_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.14.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  ultralytics_yolo: ^0.1.26
+  sensors_plus: ^5.0.1
+  audioplayers: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - android/app/src/main/assets/best_float32.tflite
